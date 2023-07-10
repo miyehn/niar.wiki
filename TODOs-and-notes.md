@@ -10,6 +10,8 @@ should get back to 'SPEC' at some point, and also work out sky atmosphere exposu
 
 [export options list](https://docs.blender.org/api/current/bpy.ops.export_scene.html)
 
+## todo: volume materials
+
 ## blender tips
 
 in preferences -> file paths -> script directories, add `path/to/niar/scripts/blender` to have blender_tools.py as an addon
