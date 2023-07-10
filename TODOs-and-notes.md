@@ -1,0 +1,11 @@
+## todo: physically correct lighting units
+
+(just moved to blender 3.6)
+
+currently it relies on blender's export option `export_import_convert_lighting_mode='RAW'` to have reasonable exposure (see scripts/blender/addons/blender_tools.py)
+
+should get back to 'SPEC' at some point, and also work out sky atmosphere exposure math.
+
+[blender lighting units conversion commit](https://projects.blender.org/blender/blender-addons/commit/9d903a93f03b)
+
+[export options list](https://docs.blender.org/api/current/bpy.ops.export_scene.html)
