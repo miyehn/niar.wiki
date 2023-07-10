@@ -9,3 +9,9 @@ should get back to 'SPEC' at some point, and also work out sky atmosphere exposu
 [blender lighting units conversion commit](https://projects.blender.org/blender/blender-addons/commit/9d903a93f03b)
 
 [export options list](https://docs.blender.org/api/current/bpy.ops.export_scene.html)
+
+## blender tips
+
+in preferences -> file paths -> script directories, add `path/to/niar/scripts/blender` to have blender_tools.py as an addon
+
+F4 to switch to camera view; view (above my addon) -> view lock -> lock camera to view
