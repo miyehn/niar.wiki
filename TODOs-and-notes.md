@@ -14,6 +14,14 @@ should get back to 'SPEC' at some point, and also work out sky atmosphere exposu
 
 [frostbite moving to pbr 3.0](https://seblagarde.files.wordpress.com/2015/07/course_notes_moving_frostbite_to_pbr_v32.pdf)
 
+## shader compile & debug pipeline
+
+shader pdb files
+
+shader re-compile should ignore unchaged files
+
+shader as an asset & hot reload
+
 ## todo: volume materials
 
 ## blender tips
