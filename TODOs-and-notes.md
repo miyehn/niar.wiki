@@ -12,6 +12,8 @@ should get back to 'SPEC' at some point, and also work out sky atmosphere exposu
 
 [article on physical lighting units](https://www.realtimerendering.com/blog/physical-units-for-lights/)
 
+[frostbite moving to pbr 3.0](https://seblagarde.files.wordpress.com/2015/07/course_notes_moving_frostbite_to_pbr_v32.pdf)
+
 ## todo: volume materials
 
 ## blender tips
