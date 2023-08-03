@@ -17,6 +17,7 @@ should get back to 'SPEC' at some point, and also work out sky atmosphere exposu
 ## shader compile & debug pipeline
 
 shader pdb files
+* do I really need to rewrite all the shaders in hlsl so I can [debug them](https://renderdoc.org/docs/how/how_shader_debug_info.html)...
 
 shader re-compile should ignore unchaged files
 
