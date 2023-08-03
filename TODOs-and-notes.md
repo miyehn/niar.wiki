@@ -10,6 +10,8 @@ should get back to 'SPEC' at some point, and also work out sky atmosphere exposu
 
 [export options list](https://docs.blender.org/api/current/bpy.ops.export_scene.html)
 
+[article on physical lighting units](https://www.realtimerendering.com/blog/physical-units-for-lights/)
+
 ## todo: volume materials
 
 ## blender tips
