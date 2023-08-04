@@ -8,10 +8,20 @@
 
 [frostbite moving to pbr 3.0](https://seblagarde.files.wordpress.com/2015/07/course_notes_moving_frostbite_to_pbr_v32.pdf)
 
+## [wip] use sky atmosphere in path tracer
+
+when switch from deferred to path tracer, should check if camera pos & sun direction changed, and regenrate luts accordingly
+
+sun color should multiply by transmittance
+
+path tracer render to file should do the same thing(s)
+
 ## shader compile & debug pipeline
 
 shader pdb files
 * do I really need to rewrite all the shaders in hlsl so I can [debug them](https://renderdoc.org/docs/how/how_shader_debug_info.html)...
+
+todo: try nsight?
 
 shader re-compile should ignore unchaged files
 
