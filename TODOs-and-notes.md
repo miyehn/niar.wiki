@@ -12,8 +12,6 @@
 
 when switch from deferred to path tracer, should check if camera pos & sun direction changed, and re-generate luts accordingly
 
-sun color should multiply by transmittance
-
 path tracer render to file should do the same thing(s)
 
 ## shader compile & debug pipeline
