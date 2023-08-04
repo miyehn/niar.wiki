@@ -14,6 +14,10 @@ when switch from deferred to path tracer, should check if camera pos & sun direc
 
 path tracer render to file should do the same thing(s)
 
+## misc
+
+in real time rendering, sun light should multiply by atmosphere transmittance
+
 ## shader compile & debug pipeline
 
 shader pdb files
