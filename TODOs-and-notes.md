@@ -10,7 +10,7 @@
 
 ## [wip] use sky atmosphere in path tracer
 
-when switch from deferred to path tracer, should check if camera pos & sun direction changed, and regenrate luts accordingly
+when switch from deferred to path tracer, should check if camera pos & sun direction changed, and re-generate luts accordingly
 
 sun color should multiply by transmittance
 
