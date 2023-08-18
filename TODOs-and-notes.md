@@ -30,9 +30,3 @@ shader re-compile should ignore unchaged files
 shader as an asset & hot reload
 
 ## todo: volume materials
-
-## blender tips
-
-in preferences -> file paths -> script directories, add `path/to/niar/scripts/blender` to have blender_tools.py as an addon
-
-F4 to switch to camera view; view (above my addon) -> view lock -> lock camera to view
