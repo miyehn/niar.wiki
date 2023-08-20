@@ -7,3 +7,5 @@ select a vertex/edge, ctrl-click "edge/face" selection to select all elements co
 select a quad strip island, then uv -> follow active quad
 
 shift + I: toggle local view for selected elems
+
+[bake high poly mesh to normal map tutorial](https://www.youtube.com/watch?v=DQPjIGncXcM)
