@@ -20,3 +20,5 @@ shader pdb files
 todo: try nsight? or maybe just PIX...
 
 ## other ideas
+
+sky LUT updates can use passed-in `cmdbuf` to avoid doing immediate submits
