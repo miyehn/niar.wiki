@@ -22,3 +22,5 @@ todo: try nsight? or maybe just PIX...
 ## other ideas
 
 sky LUT updates can use passed-in `cmdbuf` to avoid doing immediate submits
+
+is it possible to get rid of `SkyAtmosphereRender::get_descriptor_set_layout`
