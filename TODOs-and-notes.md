@@ -10,17 +10,14 @@
 
 ## get rid of Debug.RTX entirely so all paths can assume it's true
 
-## verify: sun light should multiply by atmosphere transmittance
-
 ## shader compile & debug pipeline
 
-shader pdb files
-* do I really need to rewrite all the shaders in hlsl so I can [debug them](https://renderdoc.org/docs/how/how_shader_debug_info.html)...
+shader pdb files: way to debug? PIX? nsight?
 
-todo: try nsight? or maybe just PIX...
+remove renderdoc
 
 ## other ideas
 
-sky LUT updates can use passed-in `cmdbuf` to avoid doing immediate submits
+get static linking to work or remove static linking option
 
-is it possible to get rid of `SkyAtmosphereRender::get_descriptor_set_layout`
+bake compile check command into script
