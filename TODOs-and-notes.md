@@ -20,4 +20,6 @@ remove renderdoc
 
 get static linking to work or remove static linking option
 
-bake compile check command into script
+remove GPosition gbuffer and just compute position from depth?
+
+bindless?
