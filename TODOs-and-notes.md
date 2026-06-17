@@ -18,6 +18,6 @@ remove renderdoc
 
 either get static linking to work or remove static linking option
 
-remove GPosition gbuffer and just compute position from depth?
+optimize for scene loading time
 
 bindless?
