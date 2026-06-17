@@ -8,8 +8,6 @@
 
 [frostbite moving to pbr 3.0](https://seblagarde.files.wordpress.com/2015/07/course_notes_moving_frostbite_to_pbr_v32.pdf)
 
-## get rid of Debug.RTX entirely so all paths can assume it's true
-
 ## shader compile & debug pipeline
 
 shader pdb files: way to debug? PIX? nsight?
@@ -18,7 +16,7 @@ remove renderdoc
 
 ## other ideas
 
-get static linking to work or remove static linking option
+either get static linking to work or remove static linking option
 
 remove GPosition gbuffer and just compute position from depth?
 
