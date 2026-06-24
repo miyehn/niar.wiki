@@ -20,4 +20,4 @@ either get static linking to work or remove static linking option
 
 optimize for scene loading time
 
-bindless?
+cleanup duplicate cpp/shader defines: define once in cpp and pass to shader as macros?
