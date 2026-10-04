@@ -23,3 +23,5 @@ optimize for scene loading time
 cleanup duplicate cpp/shader defines: define once in cpp and pass to shader as macros?
 
 TAA (note from claude): Only the camera's previous matrices are tracked. There is no per-object previous model matrix, so moving objects would get camera-only motion.
+
+GI temporal accumulation currently clamps to nearest single pixel when sampling history data, because samples count can't be bilinear-filtered, and using bilinear-filtered depth for validity check can be weird. Consider manual bilinear filtering at some point.
