@@ -21,3 +21,5 @@ either get static linking to work or remove static linking option
 optimize for scene loading time
 
 cleanup duplicate cpp/shader defines: define once in cpp and pass to shader as macros?
+
+TAA (note from claude): Only the camera's previous matrices are tracked. There is no per-object previous model matrix, so moving objects would get camera-only motion.
