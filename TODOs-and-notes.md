@@ -25,3 +25,5 @@ cleanup duplicate cpp/shader defines: define once in cpp and pass to shader as m
 TAA (note from claude): Only the camera's previous matrices are tracked. There is no per-object previous model matrix, so moving objects would get camera-only motion.
 
 GI temporal accumulation currently clamps to nearest single pixel when sampling history data, because samples count can't be bilinear-filtered, and using bilinear-filtered depth for validity check can be weird. Consider manual bilinear filtering at some point.
+
+Blender tooling: less janky export script? Also extend the addon to be able to tag scene objects and materials to carry custom pre-defined properties
